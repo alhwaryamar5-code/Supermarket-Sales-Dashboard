@@ -1,0 +1,2 @@
+# Supermarket-Sales-Dashboard
+A Power BI dashboard analyzing supermarket sales performance for 2019.
